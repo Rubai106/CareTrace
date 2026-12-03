@@ -38,7 +38,7 @@ All names, hospitals, figures and cases in the prototype are **illustrative demo
 - **Prototype:** the `index.html` prototype was drafted with AI assistance.
 - **Deployment:** Muse (Meta's personal AI assistant) assisted with pushing the prototype to this repo and enabling GitHub Pages.
 - **Runtime:** the page itself calls **no AI model and no external API at runtime**. It is a static page — it makes no network calls to an AI service, sends no data anywhere, and uses no API keys. The 3D scene is rendered locally in the browser.
-- **Pitch video (not in this repo):** the team's 3-minute pitch video uses Narakeet for the Bangla voiceover.
+- **Pitch video:** https://www.youtube.com/watch?v=32KJjsfG7IM
 
 ## License
 
