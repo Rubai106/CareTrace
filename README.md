@@ -23,6 +23,8 @@ Built by Team Aegis Protocol (Rubai, Brinto Das, Simanta Das, Ayeasha Reaz) for
 Aethermind 2026. The entry did not advance; the product is built anyway.
 Pitch video: https://www.youtube.com/watch?v=32KJjsfG7IM
 
+**Live demo:** https://caretrace-nq12.onrender.com (free instance — first load may take ~50s to wake)
+
 ## The seven steps, now real
 
 1. **New Referral** — case with patient initials (not full names), age, condition,
