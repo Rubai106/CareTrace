@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: caretrace
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
